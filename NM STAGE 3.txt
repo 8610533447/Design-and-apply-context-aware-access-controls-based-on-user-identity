@@ -1,0 +1,155 @@
+tage 3 – Report
+
+Title
+
+Enhancing Security Operations using Context-Aware Access Control with SOC and SIEM
+
+
+---
+
+SOC (Security Operations Center)
+
+A Security Operations Center (SOC) is a centralized unit that monitors, detects, and responds to cybersecurity threats in real time. In this project, SOC plays an important role in observing user activities and access patterns. By integrating context-aware access control, SOC can identify whether a user’s login behavior is normal or suspicious based on identity, IP address, device, and location. This helps in preventing unauthorized access and improving overall system security.
+
+
+---
+
+SOC Cycle
+
+The SOC cycle consists of continuous processes such as monitoring, detection, analysis, response, and recovery. First, the system monitors user activities. Then it detects unusual behavior like login from unknown IPs. After detection, analysis is performed to understand the threat. Based on this, response actions like blocking access or requesting OTP are taken. Finally, recovery ensures the system returns to a safe state. This cycle helps maintain continuous protection.
+
+
+---
+
+SIEM (Security Information and Event Management)
+
+SIEM is a security solution that collects and analyzes log data from different systems. It helps in detecting threats and generating alerts. In this project, SIEM is used to track login attempts, IP addresses, and user activities. By combining identity and contextual data, SIEM can identify suspicious patterns and improve decision-making for access control.
+
+
+---
+
+SIEM Cycle
+
+The SIEM cycle includes data collection, normalization, correlation, analysis, alerting, and reporting. Logs from the target website and systems are collected and analyzed. If unusual behavior is detected, alerts are generated. These alerts help administrators take action quickly. This cycle improves real-time threat detection and response.
+
+
+---
+
+MISP (Malware Information Sharing Platform)
+
+MISP is an open-source threat intelligence platform used to share information about cyber threats. In this project, MISP can be used to identify malicious IP addresses and attack patterns. By integrating MISP data, the system can block known malicious sources and improve security.
+
+
+---
+
+Your College Network Information
+
+The college network consists of systems such as computer labs, servers, Wi-Fi networks, and administrative systems. Students and staff access these systems using login credentials. The network may include internal IP addresses, routers, and firewalls. Securing this network is important to protect sensitive data such as student records and academic information.
+
+
+---
+
+How You Think You Deploy SOC in Your College
+
+To deploy SOC in a college environment, a centralized monitoring system can be established. All network devices, servers, and applications should send logs to a SIEM system. Security tools can monitor user activities, login attempts, and network traffic. A small team or automated system can analyze alerts and respond to threats. Context-aware access control can be applied to ensure only authorized users access systems under safe conditions.
+
+
+---
+
+Threat Intelligence
+
+Threat intelligence involves collecting and analyzing information about potential cyber threats. It helps in identifying malicious IP addresses, attack techniques, and vulnerabilities. In this project, threat intelligence is used to improve access control decisions. For example, if a login request comes from a known malicious IP, access can be blocked immediately.
+
+
+---
+
+Incident Response
+
+Incident response is the process of handling security breaches or attacks. It includes identification, containment, eradication, and recovery. In this project, if suspicious activity is detected (like multiple failed logins), the system can respond by blocking the user, sending alerts, or requesting additional verification. This helps reduce damage and protect the system.
+
+
+---
+
+QRadar & Understanding About Tool
+
+IBM QRadar is a popular SIEM tool used for monitoring and analyzing security events. It collects log data from multiple sources and detects threats using correlation rules. In this project, QRadar can be used to monitor user login activities, detect anomalies, and generate alerts. It provides dashboards that help visualize security events and improve decision-making.
+
+
+---
+
+Conclusion
+
+Stage 1 – Web Application Testing
+
+From web application testing, I understood how to identify vulnerabilities in websites such as SQL injection, XSS, and authentication issues. It helps in securing applications before deployment.
+
+
+---
+
+Stage 2 – Nessus Report
+
+From Nessus reports, I learned how to analyze system vulnerabilities, identify risks, and understand their severity levels. It helps in fixing security issues effectively.
+
+
+---
+
+Stage 3 – SOC / SIEM / QRadar Dashboard
+
+From SOC, SIEM, and QRadar, I understood how real-time monitoring, log analysis, and threat detection work. Dashboards help visualize attacks and improve response actions. It also showed how context-aware access improves security decisions.
+
+
+---
+
+Future Scope
+
+Stage 1 – Web Application Testing
+
+Future improvements include automated testing tools, AI-based vulnerability detection, and stronger security frameworks.
+
+
+---
+
+Stage 2 – Testing Process
+
+Testing can be enhanced using continuous monitoring, advanced scanning tools, and real-time vulnerability management systems.
+
+
+---
+
+Stage 3 – SOC / SIEM
+
+Future scope includes AI-based threat detection, automation in incident response, and integration with advanced tools like cloud security systems.
+
+
+---
+
+Topics Explored
+
+Context-Aware Access Control
+
+User Identity Verification
+
+SOC and SIEM Concepts
+
+Threat Intelligence
+
+Incident Response
+
+
+
+---
+
+Tools Explored
+
+Nessus
+
+IBM QRadar
+
+MISP
+
+
+
+---
+
+— THE END —
+
